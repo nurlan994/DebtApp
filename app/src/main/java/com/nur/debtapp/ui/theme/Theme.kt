@@ -13,7 +13,7 @@ import androidx.compose.ui.platform.LocalContext
 private val DarkColorScheme = darkColorScheme(
     primary = MainGreen,
     secondary = SecondaryGreen,
-    tertiary = Pink80
+    tertiary = MainGreen
 )
 
 private val LightColorScheme = lightColorScheme(
