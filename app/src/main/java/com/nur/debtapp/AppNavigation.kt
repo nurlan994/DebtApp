@@ -35,12 +35,12 @@ fun AppNavigation() {
         composable <MainPage>{
             MainPage(onAddClick = {
                 navController.navigate(AddPage)
-            })
+            }, viewModel)
         }
         composable <AddPage>{
             AddDebt(onBackClick = {
                 navController.popBackStack()
-            })
+            }, viewModel)
         }
     }
 }

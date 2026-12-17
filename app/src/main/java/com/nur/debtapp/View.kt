@@ -45,7 +45,7 @@ import com.nur.debtapp.ui.theme.PurpleGrey80
 import java.nio.file.WatchEvent
 
 @Composable
-fun MainPage(viewModel: DebtViewModel = viewModel(), onAddClick:() -> Unit) {
+fun MainPage(viewModel: DebtViewModel, onAddClick:() -> Unit) {
     val debtList by viewModel.debtList.collectAsStateWithLifecycle()
     Scaffold(
         floatingActionButton = {
