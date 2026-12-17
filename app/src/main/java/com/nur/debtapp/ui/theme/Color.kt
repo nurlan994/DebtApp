@@ -2,9 +2,8 @@ package com.nur.debtapp.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFAED581 )
-val PurpleGrey80 = Color(0xFFC5E1A5)
-val Pink80 = Color(0xFFAED581)
+val MainGreen = Color(0xFF90FF7D)
+val SecondaryGreen = Color(0xFFC5E1A5)
 
 val Purple40 = Color(0xFF6650a4)
 val PurpleGrey40 = Color(0xFF625b71)
